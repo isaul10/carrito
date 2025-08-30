@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <!-- FontAwesome desde CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <title>Document</title>
+  </head>
+  <body id="titulo">
+    
+    <div id="bot-car">
+      <a href="./carrito.html"> <i class="fa-solid fa-cart-shopping"></i></a>
+    </div>
+  
+    <div id="comers">
+        <div id="modo-claro">
+             <button id="boton-agregar-color"> modo oscuro</button>
+             <button id="boton-quitar-color"> modo claro</button>
+
+        </div>
+
+      <section>
+        <h1>Buscador de Productos</h1>
+        <form id="formBuscar">
+          <input
+            type="text"
+            id="inputBuscar"
+            placeholder="Buscar producto..."
+            required
+          />
+          <button type="submit">Buscar</button>
+        </form>
+
+        <h2>Resultados:</h2>
+        <div id="resultadosBusqueda"></div>
+      </section>
+      <section>
+        <h1 id="titulo">comercio</h1>
+        <h1 id="i=titulo">🛒 Simulador de Compras en un Kiosco</h1>
+        <div class="productos"></div>
+      </section>
+    </div>
+    
+
+    <script src="./main.js"></script>
+  </body>
+</html>

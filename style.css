@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 20px;
+    padding: 0;
+}
+
+.productos{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+      
+}
+.productojava{ /*clase creada en javascrip*/
+    border: 1px solid #1329f0;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+/*le agregamos estilos al boton*/
+button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+h1{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+#comers{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+section{
+     background: rgb(222, 231, 238);
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 8px;
+    max-width: 600px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+#bot-car{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0056b3 ;
+    color: white;
+    cursor: pointer;
+    width: 100px;
+    
+}
+#bot-car .fa-solid {
+
+    color:white;
+    font-size: 60px;
+    padding-left: 8px;
+}
+.color {
+    background-color: black;
+}
+#modo-claro{
+    margin-top: 30px;
+}

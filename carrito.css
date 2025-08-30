@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 20px;
+    padding: 0;
+}
+.productos-carrito{
+     border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    background: white;
+    width: 200px;
+    text-align: center;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+    padding: 10px;
+    margin-top: 20px ;
+    margin-bottom: 20px;
+
+    
+
+}
+button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+h1{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+#sec-car{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#car-id{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+#bot-doble{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    margin: 40px;
+}
+
+#bot-doble .fa-solid{
+      color:white;
+    font-size: 50px;
+    padding: 10px;
+    
+}
